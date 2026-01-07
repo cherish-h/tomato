@@ -1,0 +1,5 @@
+{
+  "name": "极简番茄 (ZenPomodoro)",
+  "description": "一个极简风格、无需登录的中文番茄时钟，支持多种计时模式、任务管理与个性化设置。",
+  "requestFramePermissions": []
+}
